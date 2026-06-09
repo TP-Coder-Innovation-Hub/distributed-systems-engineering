@@ -50,7 +50,7 @@ This guide will help you build the mental models needed to navigate these constr
 
 ## 2. CAP Theorem and Consistency Models
 
-`[Entry]` `[Mid]`
+
 
 ### The Fundamental Trade-Off
 
@@ -116,7 +116,7 @@ When choosing a consistency model, ask:
 
 ## 3. Communication Patterns
 
-`[Mid]`
+
 
 ### Synchronous vs. Asynchronous Communication
 
@@ -186,7 +186,7 @@ When REST remains appropriate:
 
 ## 4. Event-Driven Architecture
 
-`[Mid]` `[Senior]`
+
 
 ### Why Events?
 
@@ -268,7 +268,7 @@ Apache Kafka (and its managed equivalents) has become the central nervous system
 
 ## 5. Distributed Transactions: Saga Patterns
 
-`[Senior]`
+
 
 ### Why Two-Phase Commit (2PC) Fails at Scale
 
@@ -355,7 +355,7 @@ Do not use sagas when:
 
 ## 6. Workflow Orchestration and Durable Execution
 
-`[Senior]`
+
 
 ### Why Workflow Engines Exist
 
@@ -424,7 +424,7 @@ workflow OrderFulfillment(order):
 
 ## 7. Observability in Distributed Systems
 
-`[Mid]` `[Senior]`
+
 
 ### Why Observability Is Not Optional
 
@@ -497,7 +497,7 @@ Structured logs are machine-parseable (JSON) rather than free-form text. This en
 
 ## 8. Failure Modes and Resilience Patterns
 
-`[Mid]` `[Senior]`
+
 
 ### Understanding Failure in Distributed Systems
 
@@ -616,12 +616,6 @@ This guide covers the conceptual foundations. To go deeper, explore these direct
 ---
 
 ## Difficulty Levels
-
-Topics tagged with level badges indicate the recommended experience level:
-
-- `[Entry]` -- Foundational concepts for engineers beginning their distributed systems journey.
-- `[Mid]` -- Concepts that require some production experience to fully appreciate.
-- `[Senior]` -- Advanced topics that require hands-on experience with distributed systems in production.
 
 ---
 
